@@ -1,0 +1,6 @@
+{
+  "name": "InterviewAce AI",
+  "description": "Practice Smarter. Answer Better. Get Hired. Your personal AI interview coach for adaptive mock interviews, rubric-based answer evaluation, STAR behavioral coaching, and personalized performance reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
